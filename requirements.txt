@@ -1,0 +1,14 @@
+# PyTorch and Machine Learning core
+torch>=2.0.0
+numpy>=1.22.0
+scipy>=1.7.3
+
+# Image Processing and Utilities
+pillow>=9.0.0
+click>=8.0.0
+tqdm>=4.62.0
+requests>=2.26.0
+
+# Evaluation (required for Inception/FID in evaluator.py)
+# Note: tensorflow.compat.v1 compatibility is required.
+tensorflow>=2.8.0
